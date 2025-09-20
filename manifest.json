@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Smart Index",
+  "version": "1.0",
+  "description": "Smart Index for ChatGPT chats - searchable, pinnable, exportable.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://chat.openai.com/*" , "https://chatgpt.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
